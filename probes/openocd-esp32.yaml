@@ -1,0 +1,5 @@
+kind: probe
+name: openocd-esp32
+repo: https://github.com/HI-REST/hfim-probe-openocd-esp32
+description: Espressif's OpenOCD (linux amd64 or arm64) for the ESP32-C3 and the Spike rig
+tier: official

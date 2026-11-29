@@ -1,0 +1,5 @@
+kind: probe
+name: openocd
+repo: https://github.com/HI-REST/hfim-probe-openocd
+description: The system OpenOCD (0.12 or newer) with the board's own config
+tier: official

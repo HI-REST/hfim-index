@@ -1,0 +1,5 @@
+kind: simulator
+name: qemu
+repo: https://github.com/HI-REST/hfim-sim-qemu
+description: Upstream QEMU 9.2 with the SD-card fix the PolarFire HSS needs; generic RV64 CPU
+tier: official

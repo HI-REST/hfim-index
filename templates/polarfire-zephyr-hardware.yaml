@@ -1,0 +1,5 @@
+kind: template
+name: polarfire-zephyr-hardware
+repo: https://github.com/HI-REST/hfim-template-polarfire-zephyr-hardware
+description: PolarFire SoC Discovery Kit board, Zephyr SMP
+tier: official

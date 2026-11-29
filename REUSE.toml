@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "hfim-index"
+SPDX-PackageSupplier = "HI-REST"
+SPDX-PackageDownloadLocation = "https://github.com/HI-REST/hfim-index"
+
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 HI-REST and the HFIM contributors"
+SPDX-License-Identifier = "MIT"

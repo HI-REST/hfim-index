@@ -1,0 +1,5 @@
+kind: simulator
+name: qemu-xuantie
+repo: https://github.com/HI-REST/hfim-sim-qemu-xuantie
+description: The XuanTie QEMU fork with T-Head's C906 to C920 models; x86-64 hosts only
+tier: official

@@ -1,0 +1,5 @@
+kind: template
+name: polarfire-zephyr-qemu
+repo: https://github.com/HI-REST/hfim-template-polarfire-zephyr-qemu
+description: PolarFire SoC, Zephyr SMP on four U54s, on QEMU
+tier: official

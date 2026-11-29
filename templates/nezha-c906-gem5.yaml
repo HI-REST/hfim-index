@@ -1,0 +1,5 @@
+kind: template
+name: nezha-c906-gem5
+repo: https://github.com/HI-REST/hfim-template-nezha-c906-gem5
+description: Allwinner Nezha C906 on gem5, caches and NVMain
+tier: official

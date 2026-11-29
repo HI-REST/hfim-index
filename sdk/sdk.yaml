@@ -1,0 +1,5 @@
+kind: sdk
+name: sdk
+repo: https://github.com/HI-REST/hfim-sdk
+description: The build script and the fim_init/fim_exit calls a benchmark links against
+tier: official

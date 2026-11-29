@@ -1,0 +1,5 @@
+kind: simulator
+name: gem5
+repo: https://github.com/HI-REST/hfim-sim-gem5
+description: gem5 23.0 (nv-gem5 with NVMain) and HFIM's fault injectors, classic and Ruby memory
+tier: official

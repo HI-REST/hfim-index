@@ -1,0 +1,5 @@
+kind: template
+name: nezha-c906-qemu
+repo: https://github.com/HI-REST/hfim-template-nezha-c906-qemu
+description: Allwinner Nezha C906 (RV64) on XuanTie QEMU
+tier: official

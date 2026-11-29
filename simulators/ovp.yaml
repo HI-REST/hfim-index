@@ -1,0 +1,5 @@
+kind: simulator
+name: ovp
+repo: https://github.com/HI-REST/hfim-sim-ovp
+description: HFIM's OVP driver for the OVP RISC-V model; needs the OVP SDK and license of the host
+tier: official
