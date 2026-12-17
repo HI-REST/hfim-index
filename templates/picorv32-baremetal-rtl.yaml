@@ -1,0 +1,5 @@
+kind: template
+name: picorv32-baremetal-rtl
+repo: https://github.com/HI-REST/hfim-template-picorv32-baremetal-rtl
+description: PicoRV32 (RV32I) bare metal on the RTL backend
+tier: official
