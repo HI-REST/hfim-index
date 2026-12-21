@@ -1,5 +1,5 @@
 kind: simulator
 name: rtl
 repo: https://github.com/HI-REST/hfim-sim-rtl
-description: HFIM's Verilator testbench for RTL CPU designs (PicoRV32); faults in flip-flops at a clock cycle
+description: Verilator testbenches for RTL CPU designs (PicoRV32, openC906); flip-flop faults at a cycle
 tier: official
