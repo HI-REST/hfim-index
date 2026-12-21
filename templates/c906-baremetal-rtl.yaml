@@ -1,0 +1,5 @@
+kind: template
+name: c906-baremetal-rtl
+repo: https://github.com/HI-REST/hfim-template-c906-baremetal-rtl
+description: openC906 (RV64GC) bare metal on the RTL backend
+tier: official
